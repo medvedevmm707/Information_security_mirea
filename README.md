@@ -135,7 +135,7 @@ print(caesar_encrypt(text1, 15))
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ЗАДАНИЯ 1 ЧЕРЕЗ Cmd+V]
+<img width="763" height="341" alt="1" src="https://github.com/user-attachments/assets/0747be8a-8caf-4b41-91e7-d8c30f158cee" />
 
 ### 4. Ответы на контрольные вопросы
 1. **Тип шифрования:** Шифр Цезаря является **моноалфавитным** шифрованием, так как на протяжении всего сообщения каждой букве открытого текста соответствует строго одна и та же буква шифротекста, сдвинутая на фиксированное число позиций.
@@ -194,7 +194,7 @@ print(vigenere_encrypt(text2, key2))
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ЗАДАНИЯ 2 ЧЕРЕЗ Cmd+V]
+<img width="763" height="236" alt="2" src="https://github.com/user-attachments/assets/c8a40367-0e26-43a1-ab20-92daf275eec2" />
 
 ### 4. Ответы на контрольные вопросы
 1. **Тип шифрования:** Шифр Виженера является **полиалфавитным** шифрованием, так как в зависимости от позиции символа и текущей буквы ключа одна и та же буква открытого текста шифруется разными шифроалфавитами (строками таблицы Виженера).
@@ -276,7 +276,7 @@ print("Шифротекст:", " ".join(cipher3))
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ЗАДАНИЯ 3 ЧЕРЕЗ Cmd+V]
+<img width="763" height="236" alt="3" src="https://github.com/user-attachments/assets/7f6c0024-db0a-4fc8-91ef-4ba05710728e" />
 
 ### 4. Ответы на контрольные вопросы
 1. **Тип шифрования:** Гомофоническая замена является **полиалфавитным** (многозначным) шифрованием, так как одному символу исходного алфавита соответствует множество различных символов (омофонов) шифроалфавита.
@@ -350,7 +350,7 @@ print("Итоговый C2:     ", repr(c2))
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ЗАДАНИЯ 4 ЧЕРЕЗ Cmd+V]
+<img width="763" height="236" alt="4" src="https://github.com/user-attachments/assets/6660098b-24ae-4370-bdbd-c55f2339f38e" />
 
 ### 4. Ответы на контрольные вопросы
 1. **Достоинства и недостатки шифров перестановки:**
@@ -433,7 +433,7 @@ print("\nРасшифрованный текст:\n", decrypted)
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ЗАДАНИЯ 5 ЧЕРЕЗ Cmd+V]
+<img width="763" height="461" alt="5" src="https://github.com/user-attachments/assets/cf4b5253-1785-4605-a816-34d4cd926a8a" />
 
 ---
 
@@ -529,7 +529,7 @@ print(f"Автокорреляция незначима: {t_stat < 1.96}")
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР2 ЗАДАЧИ 1 ЧЕРЕЗ Cmd+V]
+<img width="763" height="296" alt="1" src="https://github.com/user-attachments/assets/b5d07080-ec8c-4393-a885-4e787dbcf1ec" />
 
 ---
 
@@ -603,7 +603,7 @@ print(f"Автокорреляция незначима: {t_stat < 1.985}")
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР2 ЗАДАЧИ 2 ЧЕРЕЗ Cmd+V]
+<img width="763" height="311" alt="2" src="https://github.com/user-attachments/assets/e60de021-2e48-4631-ba0d-4cbcad5a0ac9" />
 
 ---
 
@@ -670,7 +670,7 @@ for t in range(1, 11):
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР2 ЗАДАЧИ 3 ЧЕРЕЗ Cmd+V]
+<img width="763" height="371" alt="3" src="https://github.com/user-attachments/assets/cf97169d-e962-4694-a224-894156c14709" />
 
 ---
 
@@ -729,7 +729,7 @@ print("Расшифрованный текст:", decrypted_text)
 ```
 
 ### 3. Результат выполнения программы
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР2 ЗАДАЧИ 4 ЧЕРЕЗ Cmd+V]
+<img width="763" height="251" alt="4" src="https://github.com/user-attachments/assets/ba669627-a049-4364-b688-0c70f8d5a310" />
 
 ---
 
@@ -980,8 +980,7 @@ print("\n=== ЗАДАЧА 10 ===")
 d, m, y = 1, 12, 2026
 print(f"Дата: {d:02d}.{m:02d}.{y} -> {day_of_week_zeller(d, m, y)}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР3 ЗАДАЧ 1–10 ЧЕРЕЗ Cmd+V]
+<img width="763" height="446" alt="1" src="https://github.com/user-attachments/assets/5de8ad49-c98d-42a2-9049-ed42fb4e0173" />
 
 ---
 
@@ -1031,8 +1030,7 @@ print("Мощность алфавита: ", N)
 print("Ключ (вариант):    ", key)
 print("Зашифрованный текст:", "".join(cipher))
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР3 ЗАДАЧИ 11 ЧЕРЕЗ Cmd+V]
+<img width="763" height="236" alt="2" src="https://github.com/user-attachments/assets/99db8992-7a57-4e47-867e-19dfa2d50c61" />
 
 ---
 
@@ -1113,8 +1111,7 @@ print(f"P = {P2} (простое: {is_prime(P2)}), (P-1)/2 = {q2} (просто�
 print(f"Первообразный корень a = {a2} (проверка: {is_primitive_root(a2, P2)})")
 print(f"Сгенерированная односторонняя функция: F(x) = {a2}^x mod {P2}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР3 ЗАДАЧИ 13 ЧЕРЕЗ Cmd+V]
+<img width="763" height="416" alt="3" src="https://github.com/user-attachments/assets/69701a21-1b6e-452f-90a0-08e0c1e883b5" />
 
 ---
 
@@ -1228,8 +1225,7 @@ def analyze_ring(m: int):
 analyze_ring(11)
 analyze_ring(8)
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР4 ЗАДАНИЯ 1 ЧЕРЕЗ Cmd+V]
+<img width="763" height="311" alt="1" src="https://github.com/user-attachments/assets/b7149411-8d38-46fa-97ff-9bee5db2d86b" />
 
 ---
 
@@ -1320,8 +1316,7 @@ d = y3 % phi_n
 print(f"Уравнение: 60*({s}) + 17*({y3}) = {g3}")
 print(f"Обратный элемент d = {y3} mod 60 = {d} (проверка: {d}*17 mod 60 = {(d * e) % phi_n})")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР4 ЗАДАНИЙ 2–4 ЧЕРЕЗ Cmd+V]
+<img width="763" height="341" alt="2" src="https://github.com/user-attachments/assets/c0e70a53-5924-4e37-9900-98cf61ecf911" />
 
 ---
 
@@ -1379,8 +1374,7 @@ print(f"Шифротекст C = M^e mod n:  {cipher_codes}")
 print(f"Расшифровка M = C^d mod n: {decrypted_codes}")
 print(f"Восстановленный текст:     {decrypted_message}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР4 ЗАДАНИЯ 5 ЧЕРЕЗ Cmd+V]
+<img width="763" height="326" alt="3" src="https://github.com/user-attachments/assets/2fe10b2d-0823-4f90-9b1a-86ec9b60f535" />
 
 ---
 
@@ -1510,8 +1504,7 @@ S4 = (K - S1 - S2 - S3) % MOD
 print(f"Секрет K = {K}, доли: S1={S1}, S2={S2}, S3={S3}, S4={S4}")
 print(f"Восстановленный секрет: {(S1 + S2 + S3 + S4) % MOD}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР5 ЗАДАЧ 2–4 ЧЕРЕЗ Cmd+V]
+<img width="763" height="371" alt="1" src="https://github.com/user-attachments/assets/b6255c25-8352-47b7-a996-5f4dce73808b" />
 
 ---
 
@@ -1572,8 +1565,7 @@ recovered_Q = [aug[i][n] for i in range(n)]
 print(f"\nВосстановленная точка Q: {recovered_Q}")
 print(f"Восстановленный секрет M = x_1 = {recovered_Q[0]}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР5 ЗАДАЧИ 5 ЧЕРЕЗ Cmd+V]
+<img width="763" height="326" alt="2" src="https://github.com/user-attachments/assets/2e2c24d5-e87d-480e-85e0-03217a7caaf4" />
 
 ---
 
@@ -1667,8 +1659,7 @@ N7 = math.prod(moduli7)
 rec_M7 = sum(b_i * (N7 // m_i) * pow(N7 // m_i, -1, m_i) for b_i, m_i in shares7) % N7
 print(f"Восстановленный секрет по всем 4 долям: M = {rec_M7}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР5 ЗАДАЧ 6–7 ЧЕРЕЗ Cmd+V]
+<img width="763" height="431" alt="3" src="https://github.com/user-attachments/assets/3fd3b795-ea8b-43d8-b97c-0b9522a22256" />
 
 ---
 
@@ -1717,8 +1708,7 @@ for label, text in variants:
     print(f"  SHA-1:   {hashlib.sha1(data).hexdigest()}")
     print(f"  SHA-256: {hashlib.sha256(data).hexdigest()}\n")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР6 ЗАДАНИЯ 1 ЧЕРЕЗ Cmd+V]
+<img width="763" height="476" alt="1" src="https://github.com/user-attachments/assets/3c913ae2-57cb-41d8-99bc-fcc946074f69" />
 
 ### 3. Ответ на контрольный вопрос
 **Применение хеш-функций в информационной безопасности:**
@@ -1808,8 +1798,7 @@ for name in names:
     sha1_h = hashlib.sha1(name.encode("utf-8")).hexdigest()
     print(f"{name:30s} | Poly: {p_h:<12d} | SHA-1: {sha1_h}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР6 ЗАДАНИЙ 2–5 ЧЕРЕЗ Cmd+V]
+<img width="763" height="476" alt="2" src="https://github.com/user-attachments/assets/118b148c-bfc6-46e7-b6d2-e523b0d45c0c" />
 
 ---
 
@@ -1867,8 +1856,7 @@ print(f"ЭЦП (S = h^d mod n):  {signature}")
 print(f"Проверка (S^e mod n): {verified_h}")
 print(f"Подпись подлинна (h == h'): {h_int == verified_h}")
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР6 ЗАДАНИЯ 7 ЧЕРЕЗ Cmd+V]
+<img width="763" height="326" alt="3" src="https://github.com/user-attachments/assets/b90c8e59-93a0-45a3-86f4-2cfa3af61377" />
 
 ---
 
@@ -1890,8 +1878,7 @@ openssl dgst -md5 doc1.txt
 openssl dgst -sha1 doc1.txt
 openssl dgst -sha256 doc1.txt
 ```
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР6 ЗАДАНИЙ 6, 8, 9 ИЗ ТЕРМИНАЛА ЧЕРЕЗ Cmd+V]
+<img width="763" height="326" alt="4" src="https://github.com/user-attachments/assets/0e5e60b9-0db3-44b1-ad29-33cca23f45fd" />
 
 ---
 
@@ -1910,8 +1897,7 @@ openssl x509 -in medvedev_cert.pem -text -noout
 * **Версия стандарта сертификата:** `X.509 Version 3`
 * **Алгоритм подписи сертификата (Signature Algorithm):** `sha256WithRSAEncryption` (комбинация хеш-функции SHA-256 и асимметричного шифрования RSA; в устаревших версиях `SelfCert.exe` использовался `sha1RSA`)
 * **Алгоритм открытого ключа (Public Key Algorithm):** `rsaEncryption` (длина ключа — `2048 бит`, открытая экспонента `65537`).
-
-[СЮДА ВСТАВИТЬ СКРИНШОТ ПР6 ЗАДАНИЯ 10 ИЗ ТЕРМИНАЛА ЧЕРЕЗ Cmd+V]
+<img width="763" height="416" alt="5" src="https://github.com/user-attachments/assets/2f362c15-1288-4474-ba0b-2b284b9244fa" />
 
 ---
 
