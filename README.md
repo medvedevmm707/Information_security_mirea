@@ -93,8 +93,7 @@ print(caesar_encrypt(text1, 15))
 ```
 
 ### 3. Результат выполнения программы
-<img width="763" height="566" alt="Снимок экрана — 2026-12-01 в 18 05 39" src="https://github.com/user-attachments/assets/f031234c-1e1f-4f98-8ee2-5d1521a9b2c6" />
-
+<img width="763" height="401" alt="Снимок экрана — 2026-12-01 в 18 13 29" src="https://github.com/user-attachments/assets/86b83dc4-3b23-47ca-92ff-538eb60467c4" />
 
 ### 4. Ответы на контрольные вопросы
 1. **Тип шифрования:** Шифр Цезаря является **моноалфавитным** шифрованием, так как на протяжении всего сообщения каждой букве открытого текста соответствует строго одна и та же буква шифротекста, сдвинутая на фиксированное число позиций.
@@ -153,7 +152,7 @@ print(vigenere_encrypt(text2, key2))
 ```
 
 ### 3. Результат выполнения программы
-<img width="763" height="566" alt="Снимок экрана — 2026-12-01 в 18 07 15" src="https://github.com/user-attachments/assets/b88c73c7-af9c-46dc-a624-977bcae55536" />
+<img width="763" height="236" alt="Снимок экрана — 2026-12-01 в 18 14 53" src="https://github.com/user-attachments/assets/245da033-f83c-4d0b-bf3e-c90ef29717fe" />
 
 
 ### 4. Ответы на контрольные вопросы
@@ -236,7 +235,7 @@ print("Шифротекст:", " ".join(cipher3))
 ```
 
 ### 3. Результат выполнения программы
-<img width="763" height="566" alt="Снимок экрана — 2026-12-01 в 18 08 20" src="https://github.com/user-attachments/assets/dfed3aca-3c22-43c9-abeb-27d8d6b024c6" />
+<img width="763" height="236" alt="Снимок экрана — 2026-12-01 в 18 16 21" src="https://github.com/user-attachments/assets/f373290f-9a35-45af-91f4-d4824c23c733" />
 
 
 ### 4. Ответы на контрольные вопросы
